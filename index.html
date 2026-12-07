@@ -19,6 +19,9 @@
   <h2>About</h2>
   <p>A speedrun-style platformer built in D with SDL3, where ground tiles crumble shortly after the player steps on them, with hazard tiles that kill on contact. Includes a custom component-based game engine and a standalone level editor that outputs the JSON levels the engine loads.</p>
 
+  <h2>Download</h2>
+  <p><a href="speedrun-platformer">Download the compiled Linux binary</a></p>
+
   <h2>Post-mortem</h2> 
   <p>The most interesting part of this project was getting the crumble-tile and hazard system to feel fair. Early on, a few subtle bugs (an issue with the collision boundary check, a landing issue that let the player get stuck against solid tiles) made the platforming feel broken in ways that weren’t obvious until I actually played through full levels. Fixing those taught me how much small physics details matter for a game in order to make it feel tight and responsive.</p>
   <p>Building a separate standalone level editor was also a big part of the project, and it ended up being just as much work as the engine itself. Having a GUI tool that outputs the same JSON format the engine reads made iterating on level design much faster once it was working, but I underestimated how much time would go into small editor features like drag-painting tiles and directional hazard variants.</p>
